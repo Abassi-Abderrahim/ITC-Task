@@ -1,0 +1,98 @@
+.stat-card {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease;
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-info>h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.stat-info>p {
+  font-size: 13px;
+  color: #94a3b8;
+  margin: 2px 0 0 0;
+}
+
+.stat-trend {
+  margin-left: auto;
+  align-self: flex-end;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.stat-trend.positive {
+  color: #10b981;
+}
+
+.stat-trend.negative {
+  color: #ef4444;
+}
+
+.icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box.purple {
+  background-color: rgba(99, 91, 255, 0.12);
+}
+
+.icon-box.green {
+  background-color: rgba(16, 185, 129, 0.12);
+}
+
+.icon-box.orange {
+  background-color: rgba(245, 158, 11, 0.12);
+}
+
+@media (max-width: 768px) {
+  .stat-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px 6px;
+    gap: 6px;
+    border-radius: 14px;
+  }
+
+  .stat-icon {
+    transform: scale(0.82);
+  }
+
+  .stat-info>h2 {
+    font-size: 16px;
+  }
+
+  .stat-info>p {
+    font-size: 10px;
+  }
+}
