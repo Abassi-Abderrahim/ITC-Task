@@ -57,13 +57,12 @@
 
 .tab-btn {
   padding: 7px 16px;
-  border-radius: 999px;
+  border-radius: 100px;
   border: 1px solid rgba(148, 163, 184, 0.25);
   background: transparent;
   color: #64748b;
   font-size: 13px;
   font-weight: 500;
-  cursor: pointer;
   transition: all 0.2s ease;
 }
 
@@ -239,7 +238,6 @@
 .action-btn {
   background: transparent;
   border: none;
-  cursor: pointer;
   padding: 6px;
   border-radius: 8px;
   display: flex;

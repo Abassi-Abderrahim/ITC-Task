@@ -91,11 +91,24 @@ function App() {
     );
   };
 
+  
+  const hour = new Date().getHours();
+  const greeting = hour < 12
+    ? { title: 'Good morning! 👋', subtitle: "Here's what's happening with your tasks today." }
+    : hour < 18
+    ? { title: 'Good afternoon! ☀️', subtitle: "Here's what's happening with your tasks today." }
+    : { title: 'Good evening! 🌙', subtitle: "Keep going! You're doing great." };
+
   return (
     <div className="app-layout">
       <Sidebar />
       <div className="main-content">
         <Header />
+        
+        <div className="greeting-section">
+          <h1>{greeting.title}</h1>
+          <p>{greeting.subtitle}</p>
+        </div>
 
         <div className="stats-grid">
           <StatCard
